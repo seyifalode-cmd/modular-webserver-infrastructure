@@ -1,4 +1,8 @@
-**modular-webserver-infrastructure** — A cleanly modularized Terraform project that provisions a production-ready Apache web server on AWS EC2, demonstrating infrastructure separation of concerns with dedicated VPC and compute modules.
+# Modular Web Server Infrastructure
+
+Oluwaseyi Michael Falode | Cloud & DevOps Engineering | Toronto, ON
+
+A cleanly modularized Terraform project that provisions a production-ready Apache web server on AWS EC2, demonstrating infrastructure separation of concerns with dedicated VPC and compute modules.
 
 ---
 
